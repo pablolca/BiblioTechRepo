@@ -1,4 +1,4 @@
-package com.bibliotech;
+package utilidad;
 import java.util.Scanner;
 
 /**
